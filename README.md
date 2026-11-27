@@ -80,7 +80,6 @@ project-root/
 │       └── QA.csv          # Generated question-answer CSV
 │
 ├── data/                   # Local input documents used by the experiment
-├── .env                    # Local API credentials (must not be committed)
 ├── .env.example            # Safe environment-variable template (recommended)
 ├── .gitignore
 └── README.md
