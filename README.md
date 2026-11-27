@@ -167,8 +167,6 @@ http://127.0.0.1:8080
 5. The backend generates questions, retrieves document passages, and generates answers.
 6. The question-answer pairs are written to `static/output/QA.csv`.
 
-**Output note:** The current FastAPI backend writes a CSV file named `QA.csv`. The provided HTML currently contains text referring to a downloadable PDF, but the backend response points to the CSV file. Update the UI wording and download handling if you want the browser to offer a CSV download accurately.
-
 ---
 
 ## Question Generation and Answering
@@ -232,7 +230,6 @@ This requires the configured PDF to exist at the path specified in the test scri
 ## Important Limitations and Notes
 
 - The FAISS vector store is created in memory by the current pipeline. The code shown does not persist the vector index between runs.
-- The question-generation and answer-generation steps require OpenAI API access and may incur API usage costs.
 - The current web workflow writes a CSV file, not a generated PDF.
 - The current `app.py` saves uploaded files using the supplied filename. For production use, add filename sanitization, file-size limits, content validation, and safer upload handling.
 - The current application does not show authentication or user-specific document isolation. Do not expose it publicly with sensitive documents in its present form.
